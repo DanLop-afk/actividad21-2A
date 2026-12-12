@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de red · actividad21-2A</title>
+<link rel="canonical" href="https://danlop-afk.github.io/actividad21-2A/laboratorio/">
+<link rel="stylesheet" href="/actividad21-2A/assets/main.css">
+</head>
+
+  <body>
+    <div class="container">
+      <header><a href="/actividad21-2A/"><b>◉ &nbsp; Bitácora de redes</b></a><nav><a href="/actividad21-2A/">Inicio</a><a href="/actividad21-2A/laboratorio/">Laboratorio</a><a href="/actividad21-2A/acerca/">Sobre mí</a></nav></header>
+
+      <div class="content-container">
+        <h1>
+  Laboratorio de red
+</h1>
+<article>
+  <p><img src="/actividad21-2A/assets/dns.svg" alt="Un equipo envía una consulta al servidor DNS y recibe una respuesta" /></p>
+
+<h2 id="falla-mi-wifi-o-la-salida-a-internet">¿Falla mi wifi o la salida a Internet?</h2>
+
+<p>Para comparar dos conexiones utilizo el mismo portátil y repito la prueba primero por wifi y después por cable. Dejo las descargas en pausa y apunto la hora de cada serie.</p>
+
+<ol>
+  <li>Abro PowerShell y ejecuto <code class="language-plaintext highlighter-rouge">ipconfig</code>. Busco la puerta de enlace del adaptador que estoy usando.</li>
+  <li>Si la puerta de enlace es 192.168.1.1, ejecuto <code class="language-plaintext highlighter-rouge">ping -n 10 192.168.1.1</code>. Sustituyo esa IP si mi router usa otra.</li>
+  <li>Repito con <code class="language-plaintext highlighter-rouge">ping -n 10 1.1.1.1</code>. Anoto el mínimo, la media, el máximo y los paquetes perdidos en las dos pruebas.</li>
+  <li>Ejecuto <code class="language-plaintext highlighter-rouge">nslookup example.org</code> para comprobar la resolución del nombre por separado.</li>
+</ol>
+
+<h2 id="cómo-leo-los-datos">Cómo leo los datos</h2>
+
+<p>Si ya hay saltos grandes de tiempo hasta el router por wifi y desaparecen al conectar el cable, revisaría antes la cobertura. Si el primer tramo es estable, compararía varios destinos externos. Un equipo puede limitar las respuestas ICMP aunque su servicio web funcione.</p>
+
+<p><a href="/actividad21-2A/">Volver a los apuntes</a></p>
+
+</article>
+
+      </div>
+      <footer>Daniel López · ASIR &nbsp; / &nbsp; actividad21-2A · <a href="https://github.com/LeNPaul/Lagrange">Lagrange</a></footer>
+
+    </div>
+  </body>
+</html>

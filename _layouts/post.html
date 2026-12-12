@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<small>{{ page.tag }} / {{ page.date | date: "%d.%m.%Y" }}</small>
+<h1>{{ page.title }}</h1>
+<article>
+<img src="{{ page.image | relative_url }}" alt="{{ page.alt }}">
+{{ content }}
+</article>
+<a href="{{ '/' | relative_url }}">&larr; Inicio</a>

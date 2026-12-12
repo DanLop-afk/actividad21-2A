@@ -1,0 +1,50 @@
+---
+---
+
+$sans-serif-font-family: "Quattrocento Sans", sans-serif;
+$serif-font-family:      "PT Serif", Georgia, "Times New Roman", serif;
+$code-font-family:       "Source Code Pro", monospace;
+
+$body-color:             #505050;
+$link-color:             black;
+
+$code-background-color:   #f5f5f5;
+$pagination-button-color: #e0e0e0;
+
+$dark-gray-color:        #333;
+$light-gray-color:       #999;
+$extra-light-gray-color: #ccc;
+
+$container-responsive-width: 768px;
+$elements-responsive-width:  30em;
+
+$icon-transition-time: .5s;
+$envelope-color:       #f39c12;
+$twitter-color:        #00aced;
+$instagram-color:      #375989;
+$github-color:         #343434;
+$linkedin-color:       #0073a4;
+$facebook-color:       #3d5b99;
+$pinterest-color:      #bd081c;
+$medium-color:         #00AB6C;
+$codepen-color:        black;
+$rss-color:            #ff6600;
+
+@import "-sections-dir";
+
+body{background:#fcfbf6;color:#193441;font:19px/1.6 Georgia,serif;margin:0}
+.container{width:min(90%,820px)}
+header,footer,nav,small{font:600 15px/1.6 Arial,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding:24px 0;border-bottom:1px solid #becbc9;margin-bottom:44px}
+nav{display:flex;gap:21px}
+footer{border-top:1px solid #becbc9;color:#42616b;font-weight:400}
+a,small{color:#006e65}a:hover{text-decoration:underline}
+small{font-size:12px;letter-spacing:1.6px}
+h1,h2{color:#132f40;font-family:Georgia,serif;line-height:1.1;letter-spacing:-.03em}
+h1{font-size:clamp(35px,5vw,53px);margin:14px 0 22px}
+h2{font-size:29px;margin:12px 0}
+img{width:100%;border-radius:8px;display:block;margin:0}
+.entry{display:grid;grid-template-columns:34% 1fr;gap:28px;align-items:center;padding:26px 0;border-top:1px solid #becbc9;color:inherit}
+.entry p{margin:0;font:17px/1.5 Arial,sans-serif}.entry:hover{text-decoration:none}.entry:hover h2{color:#006e65;text-decoration:underline}
+article img{max-width:560px;margin:24px auto}code{overflow-wrap:anywhere}
+@media(max-width:600px){.entry{grid-template-columns:1fr;gap:14px}header{margin-bottom:26px}}

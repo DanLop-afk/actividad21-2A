@@ -1,0 +1,12 @@
+---
+layout: default
+title: Bitácora de redes
+---
+<small>IAW &nbsp; / &nbsp; CUADERNO 02</small>
+<h1>¿Dónde se pierde el tiempo?</h1>
+<p>Cuando un juego se congela o una web tarda en abrir, suelo escuchar que «va mal Internet». En estos apuntes de ASIR separo las pistas que deja cada problema.</p>
+{% for post in site.posts %}
+<a class="entry" href="{{ post.url | relative_url }}">
+<img alt="{{ post.alt }}" src="{{ post.image | relative_url }}">
+<div><small>{{ post.tag }} &nbsp; / &nbsp; {{ post.date | date: "%d.%m.%Y" }}</small><h2>{{ post.title }}</h2><p>{{ post.summary }}</p></div></a>
+{% endfor %}

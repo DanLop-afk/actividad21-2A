@@ -1,0 +1,8 @@
+title: actividad21-2A
+description: Bitácora de redes de Daniel López
+author: Daniel López
+baseurl: ""
+url: ""
+permalink: /apuntes/:title/
+exclude: [vendor/, docs/, amplify.yml, README.md, LICENSE.md, Gemfile, Gemfile.lock]
+include: [".nojekyll"]
