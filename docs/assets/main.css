@@ -588,5 +588,12 @@ code {
     margin-bottom: 26px;
   }
 }
+.container a.entry, .container header a {
+  text-decoration: none;
+}
+
+.container header a:hover, .container a.entry:hover h2 {
+  text-decoration: underline;
+}
 
 /*# sourceMappingURL=main.css.map */

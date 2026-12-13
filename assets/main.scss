@@ -48,3 +48,5 @@ img{width:100%;border-radius:8px;display:block;margin:0}
 .entry p{margin:0;font:17px/1.5 Arial,sans-serif}.entry:hover{text-decoration:none}.entry:hover h2{color:#006e65;text-decoration:underline}
 article img{max-width:560px;margin:24px auto}code{overflow-wrap:anywhere}
 @media(max-width:600px){.entry{grid-template-columns:1fr;gap:14px}header{margin-bottom:26px}}
+.container a.entry,.container header a{text-decoration:none}
+.container header a:hover,.container a.entry:hover h2{text-decoration:underline}
